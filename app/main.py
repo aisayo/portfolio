@@ -5,11 +5,14 @@ from fastapi.responses import HTMLResponse
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
+from datetime import datetime
+
 BASE_DIR = Path(__file__).resolve().parent
 
 app = FastAPI(title="Portfolio")
 app.mount("/static", StaticFiles(directory=BASE_DIR / "static"), name="static")
 templates = Jinja2Templates(directory=BASE_DIR / "templates")
+templates.env.globals["current_year"] = datetime.now().year
 
 
 @app.get("/", response_class=HTMLResponse)
