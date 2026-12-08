@@ -1,0 +1,15 @@
+slug: auth0-gateway
+order: 2
+title: Securing machine-to-machine traffic for a healthcare research organization
+summary: An Auth0 API and authentication gateway protecting PHI across millions of annual inquiries.
+org: Healthcare research organization (OmbuLabs client)
+role: Software Engineer
+problem: >
+  Machine-to-machine traffic carrying protected health information (PHI)
+  needed to be secured at scale.
+actions:
+  - Designed an Auth0 API and authentication gateway.
+  # TODO: add design decisions, tradeoffs, and how you worked with the client
+outcome: >
+  Secured machine-to-machine traffic for millions of annual inquiries and PHI.
+tags: [Auth0, API design, Security, Healthcare]

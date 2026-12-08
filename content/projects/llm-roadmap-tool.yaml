@@ -1,0 +1,14 @@
+slug: llm-roadmap-tool
+order: 3
+title: An LLM-powered upgrade roadmap generator
+summary: A tool that generates upgrade roadmaps from a connected repository or an app description.
+org: OmbuLabs
+role: Software Engineer, contributor
+problem: >
+  Clients were paying for roadmap engagements that cost up to $12K.
+actions:
+  - Contributed to an LLM-powered tool that generates upgrade roadmaps.
+  # TODO: say which parts you built (prompts, evaluation, integration, etc.)
+outcome: >
+  Replaces roadmap engagements that cost clients up to $12K.
+tags: [LLM, AI, Automation]

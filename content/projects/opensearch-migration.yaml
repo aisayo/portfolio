@@ -1,0 +1,16 @@
+slug: opensearch-migration
+order: 1
+title: Moving a 500K-user platform from Elasticsearch to OpenSearch
+summary: A zero-downtime search migration that cut infrastructure cost and kept every feature working.
+org: Human services platform (OmbuLabs client)
+role: Software Engineer, supporting the migration
+problem: >
+  The platform's search ran on Elasticsearch and needed to move to OpenSearch
+  without interrupting service for more than 500,000 users.
+actions:
+  - Supported the migration to OpenSearch.
+  - Kept full feature parity with the existing search behavior.
+  # TODO: add what you personally did, in your own words
+outcome: >
+  Migrated with zero downtime and full feature parity, reducing infrastructure cost.
+tags: [OpenSearch, Elasticsearch, Migration]
