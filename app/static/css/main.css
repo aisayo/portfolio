@@ -24,6 +24,20 @@
   --space-4: 1.5rem;
   --space-5: 2.5rem;
   --space-6: 4rem;
+
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #0c0a09;
+    --color-surface: #1c1917;
+    --color-text: #fafaf9;
+    --color-muted: #a8a29e;
+    --color-border: #292524;
+    --color-accent: #60a5fa;
+    --color-accent-hover: #93c5fd;
+  }
 }
 
 *,
