@@ -169,3 +169,5 @@ main { flex: 1; }
   color: var(--color-muted);
   font-size: var(--text-sm);
 }
+
+.prose { max-width: 40rem; }
