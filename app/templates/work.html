@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="section">
+  <h1>Work</h1>
+  <p class="lead">
+    A few projects, told as problems and outcomes rather than job titles.
+  </p>
+  <div class="grid">
+    {% for project in projects %}
+      {% include "partials/project_card.html" %}
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

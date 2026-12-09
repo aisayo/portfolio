@@ -17,6 +17,10 @@
                {% if request.url.path == '/' %}aria-current="page"{% endif %}>Home</a>
           </li>
           <li>
+            <a href="{{ url_for('work') }}"
+               {% if request.url.path.startswith('/work') %}aria-current="page"{% endif %}>Work</a>
+          </li>
+          <li>
             <a href="{{ url_for('about') }}"
                {% if request.url.path == '/about' %}aria-current="page"{% endif %}>About</a>
           </li>

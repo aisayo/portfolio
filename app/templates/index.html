@@ -14,13 +14,7 @@
   <h2>Selected work</h2>
   <div class="grid">
     {% for project in projects %}
-    <article class="card">
-      <h3>{{ project.title }}</h3>
-      <p>{{ project.summary }}</p>
-      <ul class="tags">
-        {% for tag in project.tags %}<li>{{ tag }}</li>{% endfor %}
-      </ul>
-    </article>
+      {% include "partials/project_card.html" %}
     {% endfor %}
   </div>
 </section>

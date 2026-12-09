@@ -29,6 +29,14 @@ def index(request: Request):
 def about(request: Request):
     return templates.TemplateResponse(request, "about.html", {"title": "About"})
 
+@app.get("/work", response_class=HTMLResponse)
+def work(request: Request):
+    return templates.TemplateResponse(
+        request,
+        "work.html",
+        {"title": "Work", "projects": load_projects()},
+    )
+
 @app.get("/health")
 def health():
     return {"status": "ok"}
