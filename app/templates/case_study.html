@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block content %}
+<article class="section prose">
+  <a href="{{ url_for('work') }}">&larr; All work</a>
+  <h1>{{ project.title }}</h1>
+  <p class="lead">{{ project.summary }}</p>
+
+  <dl class="meta">
+    <div><dt>Organization</dt><dd>{{ project.org }}</dd></div>
+    <div><dt>Role</dt><dd>{{ project.role }}</dd></div>
+  </dl>
+
+  <h2>The problem</h2>
+  <p>{{ project.problem }}</p>
+
+  <h2>What I did</h2>
+  <ul>
+    {% for action in project.actions %}<li>{{ action }}</li>{% endfor %}
+  </ul>
+
+  <h2>The outcome</h2>
+  <p>{{ project.outcome }}</p>
+
+  <ul class="tags">
+    {% for tag in project.tags %}<li>{{ tag }}</li>{% endfor %}
+  </ul>
+</article>
+{% endblock %}

@@ -1,13 +1,13 @@
 from pathlib import Path
 
-from fastapi import FastAPI, Request
+from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import HTMLResponse
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
 from datetime import datetime
 
-from app.content import load_projects
+from app.content import get_project, load_projects
 
 BASE_DIR = Path(__file__).resolve().parent
 
@@ -35,6 +35,17 @@ def work(request: Request):
         request,
         "work.html",
         {"title": "Work", "projects": load_projects()},
+    )
+
+@app.get("/work/{slug}", response_class=HTMLResponse)
+def case_study(request: Request, slug: str):
+    project = get_project(slug)
+    if project is None:
+        raise HTTPException(status_code=404, detail="Case study not found")
+    return templates.TemplateResponse(
+        request,
+        "case_study.html",
+        {"title": project.title, "project": project},
     )
 
 @app.get("/health")

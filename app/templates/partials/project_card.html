@@ -1,5 +1,5 @@
 <article class="card">
-  <h3>{{ project.title }}</h3>
+  <h3><a href="{{ url_for('case_study', slug=project.slug) }}">{{ project.title }}</a></h3>
   <p>{{ project.summary }}</p>
   <ul class="tags">
     {% for tag in project.tags %}<li>{{ tag }}</li>{% endfor %}
