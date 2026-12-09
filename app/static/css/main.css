@@ -137,3 +137,35 @@ main { flex: 1; }
     gap: var(--space-2);
   }
 }
+
+.hero { padding-block: var(--space-6) var(--space-5); }
+
+.eyebrow {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.lead {
+  max-width: 40rem;
+  font-size: var(--text-lg);
+  color: var(--color-muted);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  list-style: none;
+  margin: var(--space-3) 0 0;
+  padding: 0;
+}
+.tags li {
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  padding: 0.1rem 0.6rem;
+  color: var(--color-muted);
+  font-size: var(--text-sm);
+}

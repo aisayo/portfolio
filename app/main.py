@@ -7,6 +7,8 @@ from fastapi.templating import Jinja2Templates
 
 from datetime import datetime
 
+from app.content import load_projects
+
 BASE_DIR = Path(__file__).resolve().parent
 
 app = FastAPI(title="Portfolio")
@@ -17,8 +19,11 @@ templates.env.globals["current_year"] = datetime.now().year
 
 @app.get("/", response_class=HTMLResponse)
 def index(request: Request):
-    return templates.TemplateResponse(request, "index.html", {"title": "Home"})
-
+    return templates.TemplateResponse(
+        request,
+        "index.html",
+        {"title": "Home", "projects": load_projects()},
+    )
 
 @app.get("/health")
 def health():
